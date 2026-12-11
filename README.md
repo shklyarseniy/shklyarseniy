@@ -1,16 +1,32 @@
-## Hi there 👋
+# Arseniy A. Shklyar
 
-<!--
-**shklyarseniy/shklyarseniy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Protistology | PhD student**
 
-Here are some ideas to get you started:
+I study the biology and diversity of microbial eukaryotes, 
+with a particular focus on amoebae and their parasites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research interests
+
+- Amoebozoa
+- Early-diverging and canonical microsporidia, and their relatives
+- Intranuclear parasites and host–parasite interactions
+- Molecular phylogenetics and integrative taxonomy
+
+## Affiliations
+
+**Saint Petersburg State University**  
+Department of Invertebrate Zoology, Faculty of Biology
+
+**Institute of Cytology, Russian Academy of Sciences**  
+Laboratory of Cytology of Unicellular Organisms
+
+## Research data
+
+This GitHub profile hosts sequence alignments, phylogenetic 
+trees and supplementary materials associated with my research.
+
+## Contact & academic profiles
+
+- [Email](mailto:a.shklyar@spbu.ru)
+- [ORCID](https://orcid.org/0009-0003-2584-0225)
+- [ResearchGate](https://www.researchgate.net/profile/Arseniy-Shklyar)
