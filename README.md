@@ -26,6 +26,6 @@ trees and supplementary materials associated with my research.
 
 ## Contact & academic profiles
 
-- [Email](mailto:a.shklyar@spbu.ru)
-- [ORCID](https://orcid.org/0009-0003-2584-0225)
+- [Email](mailto:a.shklyar@spbu.ru) — a.shklyar@spbu.ru
+- [ORCID](https://orcid.org/0009-0003-2584-0225) — 0009-0003-2584-0225
 - [ResearchGate](https://www.researchgate.net/profile/Arseniy-Shklyar)
