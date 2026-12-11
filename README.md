@@ -10,7 +10,6 @@ with a particular focus on amoebae and their parasites.
 - Amoebozoa
 - Early-diverging and canonical microsporidia, and their relatives
 - Intranuclear parasites and host–parasite interactions
-- Molecular phylogenetics and integrative taxonomy
 
 ## Affiliations
 
