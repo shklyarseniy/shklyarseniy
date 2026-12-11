@@ -1,6 +1,6 @@
 # Arseniy Shklyar
 
-**Protistology | PhD student**
+**PhD student**
 
 I study the biology and diversity of microeukaryotes, with a particular focus on amoebae and their parasites.
 
