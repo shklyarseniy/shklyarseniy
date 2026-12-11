@@ -1,4 +1,4 @@
-# Arseniy A. Shklyar
+# Arseniy Shklyar
 
 **Protistology | PhD student**
 
