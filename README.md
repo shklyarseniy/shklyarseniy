@@ -8,7 +8,7 @@ with a particular focus on amoebae and their parasites.
 ## Research interests
 
 - Amoebozoa
-- Early-diverging and canonical microsporidia, and their relatives
+- Basal and canonical microsporidia, and their relatives
 - Intranuclear parasites and host–parasite interactions
 
 ## Affiliations
