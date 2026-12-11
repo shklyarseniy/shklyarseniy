@@ -21,8 +21,8 @@ Laboratory of Cytology of Unicellular Organisms
 
 ## Research data
 
-This GitHub profile hosts sequence alignments, phylogenetic 
-trees and supplementary materials associated with my research.
+This GitHub profile hosts sequence alignments, phylogenetic trees and supplementary materials associated with my research,
+as well as a curated collection of records of parasites and putative parasites of protists.
 
 ## Contact & academic profiles
 
